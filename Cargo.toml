@@ -35,7 +35,7 @@ missing_docs_in_private_items = "warn"
 
 [dev-dependencies]
 assert_cmd = "=2.2.2"
-indoc = "=2.0.8"
+indoc = "=2.0.9"
 predicates = "=3.1.4"
 rstest = "=0.29.1"
 similar-asserts = "=2.0.0"
